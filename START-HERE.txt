@@ -1,0 +1,31 @@
+MY 90 DAYS — START HERE
+
+This is a small installable web app (PWA).
+
+IMPORTANT:
+- Your entries are stored in the browser on the device you use.
+- This first version does not sync between devices and does not have a password.
+- Do not enter highly private information until you are comfortable with local device storage.
+- Keep a backup/export of anything important; clearing browser data can remove entries.
+
+EASIEST WAY TO PUT IT ONLINE:
+1. On your Windows computer, extract this ZIP.
+2. Create a GitHub account if you do not already have one.
+3. Create a new PUBLIC repository named my-90-days (do not add a README).
+4. Upload all files INSIDE this folder to the repository root (index.html, styles.css, app.js, etc.).
+5. In the repository, open Settings > Pages.
+6. Under Build and deployment, choose Deploy from a branch.
+7. Select branch main and folder /(root), then Save.
+8. Wait for GitHub Pages to publish. Its address will look like https://YOUR-USERNAME.github.io/my-90-days/
+9. Open that address in Chrome on your Android phone.
+10. In Chrome, tap the three-dot menu and choose Install app or Add to Home screen, then confirm.
+
+If GitHub Pages offers a different menu label, choose the option that publishes the main branch from the root folder.
+After publishing, use the site URL on your phone. The app can then load offline after its first successful visit.
+
+To test on your Windows computer before publishing:
+- Open the folder in VS Code and use its Live Server extension, or
+- run: py -m http.server 8000
+- then visit http://localhost:8000 in your browser.
+
+This is a starter app, not a store-published Android APK.

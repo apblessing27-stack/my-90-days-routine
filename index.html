@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#d96b98">
+  <meta name="description" content="A gentle 90-day personal growth planner for faith, learning and wellbeing.">
+  <title>My 90 Days</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <div class="brand"><span class="flower">✿</span><div><h1>My 90 Days</h1><p>A little progress every day.</p></div></div>
+  <div class="hero-stats"><div><strong id="dayLabel">DAY 1</strong><small>your journey</small></div><div><strong id="overall">0%</strong><small>90-day progress</small></div></div>
+  <div class="bar"><span id="overallBar"></span></div>
+</header>
+<main>
+  <nav class="tabs" aria-label="App sections">
+    <button class="tab active" data-tab="today">Today</button>
+    <button class="tab" data-tab="faith">Faith</button>
+    <button class="tab" data-tab="study">Study</button>
+    <button class="tab" data-tab="wellness">Wellness</button>
+    <button class="tab" data-tab="diary">Diary</button>
+    <button class="tab" data-tab="calendar">Calendar</button>
+  </nav>
+
+  <section class="panel active" id="today">
+    <div class="section-heading"><div><p class="eyebrow">YOUR DAILY RESET</p><h2>Today's checklist</h2></div><span class="date-pill" id="todayDate"></span></div>
+    <div class="daily-progress"><div><b>Daily completion</b><b id="dailyPercent">0%</b></div><div class="bar pale"><span id="dailyBar"></span></div></div>
+    <div id="checklist" class="checklist"></div>
+    <button class="primary full" id="completeDay">Mark this day complete</button>
+    <p class="hint" id="completeHint">Complete the checklist to mark your day finished.</p>
+    <div class="quote-card"><p class="eyebrow">A LITTLE REMINDER</p><blockquote id="quote">Small steps every day create big changes.</blockquote><button class="text-button" id="newQuote">Another reminder ↻</button></div>
+  </section>
+
+  <section class="panel" id="faith">
+    <p class="eyebrow">MAKE SPACE FOR GOD</p><h2>Prayer & Bible journal</h2>
+    <label>Bible verse or reference<input id="verse" placeholder="e.g. Psalm 23:1"></label>
+    <label>What stood out to me?<textarea id="reflection" rows="3" placeholder="Write what you learned from today's reading..."></textarea></label>
+    <label>My prayer<textarea id="prayer" rows="5" placeholder="Dear God, today I want to pray about..."></textarea></label>
+    <p class="save-note">Your entries save automatically on this device.</p>
+  </section>
+
+  <section class="panel" id="study">
+    <p class="eyebrow">KEEP LEARNING</p><h2>Study planner</h2>
+    <label>What am I studying?<input id="studyTopic" placeholder="Subject or skill"></label>
+    <label>Today's learning goal<textarea id="studyGoal" rows="3" placeholder="What would I like to understand today?"></textarea></label>
+    <label>Notes<textarea id="studyNotes" rows="5" placeholder="Write your notes here..."></textarea></label>
+    <p class="save-note">Your entries save automatically on this device.</p>
+  </section>
+
+  <section class="panel" id="wellness">
+    <p class="eyebrow">CARE FOR YOURSELF</p><h2>Wellness tracker</h2>
+    <label>Movement I did today<textarea id="movement" rows="3" placeholder="A walk, stretching, dancing, sport, or rest..."></textarea></label>
+    <label>Sleep last night (hours)<input id="sleep" type="number" min="0" max="24" step="0.5" placeholder="e.g. 8"></label>
+    <label>How am I feeling?<select id="mood"><option value="">Choose one (optional)</option><option>Calm</option><option>Happy</option><option>Hopeful</option><option>Tired</option><option>Stressed</option><option>Not sure</option></select></label>
+    <p class="save-note">Rest counts as caring for yourself, too.</p>
+  </section>
+
+  <section class="panel" id="diary">
+    <p class="eyebrow">A SPACE FOR YOUR THOUGHTS</p><h2>Personal diary</h2>
+    <label>What is on my mind today?<textarea id="diaryText" rows="9" placeholder="Today I feel... I am grateful for... Something I learned..."></textarea></label>
+    <p class="save-note">Your diary saves automatically on this device. This first version is not password-protected.</p>
+  </section>
+
+  <section class="panel" id="calendar">
+    <p class="eyebrow">90 DAYS, ONE STEP AT A TIME</p><h2>Your 90-day calendar</h2>
+    <p class="hint">Choose a day to view or edit its checklist and journal entries.</p>
+    <div class="calendar-top"><button class="round" id="prevDay" aria-label="Previous day">‹</button><strong id="selectedDay">Day 1 selected</strong><button class="round" id="nextDay" aria-label="Next day">›</button></div>
+    <div class="calendar-grid" id="calendarGrid"></div>
+    <div class="legend"><span><i class="dot done"></i> Completed</span><span><i class="dot current"></i> Selected</span></div>
+  </section>
+</main>
+<footer>Be patient with yourself. Growth takes time. ♡</footer>
+<script src="app.js"></script>
+</body>
+</html>
